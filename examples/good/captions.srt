@@ -1,0 +1,23 @@
+1
+00:00:00,100 --> 00:00:02,000
+Karna knew the curse
+
+2
+00:00:02,050 --> 00:00:03,400
+He fought anyway
+
+3
+00:00:03,450 --> 00:00:05,600
+His chariot wheel sank
+
+4
+00:00:05,650 --> 00:00:07,600
+His bow slipped away
+
+5
+00:00:07,650 --> 00:00:09,800
+Still, he asked for fairness
+
+6
+00:00:09,850 --> 00:00:11,400
+He never got it
